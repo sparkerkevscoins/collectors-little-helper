@@ -20,6 +20,7 @@ Version 1.7.1 — see the [version history](https://sparkerkevscoins.github.io/c
 | `CLH_Entry_Form.html` | Form for adding and updating coins, with or without an AI assistant, including graded (slabbed) coins — open in any browser |
 | `CLH_QuickStart_Guide.html` | Printable quick start guide and field reference |
 | `CLH_First_Coin_Guide.pdf` | One printed page: add your first coin, step by step, with or without an AI |
+| `CLH_Welcome_Video.mp4` | One-minute welcome: who the kit is for and where to start |
 | `CLH_First_Coin_Video.mp4` | The same, as a two-and-a-half-minute video with voiceover and captions |
 | `CLH_INDEX_Tour_Video.mp4` | Two-minute tour of the INDEX tab: what the totals tell you and where to look next |
 | `CLH_Resources.html` | Curated guide to trusted dealers, communities, books and research sources, plus the kit author's own collecting story |
