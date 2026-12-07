@@ -94,6 +94,21 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
 .stuck-table td:first-child{font-weight:600;color:#1a2744;width:38%}
 .where{display:inline-block;font-size:11.5px;font-weight:700;color:#1a6b5c;background:#e8f3f0;border-radius:3px;padding:2px 8px;margin-bottom:6px}
 
+/* Videos (v1.7.1, Dec 2026) */
+.vid-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.vid-card{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--gold);border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
+.vid-card.start{grid-column:1 / -1;border-top-color:var(--navy)}
+.vid-card video{display:block;width:100%;aspect-ratio:16/9;background:#1a2744}
+.vid-body{padding:12px 16px 14px;font-family:system-ui,sans-serif}
+.vid-tag{font-size:10.5px;font-weight:700;letter-spacing:1px;color:#b8962e;text-transform:uppercase}
+.vid-title{font-size:15px;font-weight:700;color:var(--navy);margin:3px 0 4px}
+.vid-title span{font-weight:500;color:#7a8ba0;font-size:12.5px;margin-left:6px}
+.vid-desc{font-size:13px;color:var(--mid);line-height:1.5}
+.vid-link{font-size:12px;margin-top:6px}
+.vid-link a{color:var(--navy);border-bottom:1px solid var(--gold);text-decoration:none}
+.vid-soon{margin-top:16px;font-family:system-ui,sans-serif;font-size:12.5px;color:#7a8ba0}
+@media(max-width:640px){.vid-grid{grid-template-columns:1fr}}
+
 /* Collector's journey (v1.7.1) */
 .journey{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 8px;counter-reset:j}
 .journey .j-stage{position:relative;background:#fff;border:1px solid #e3ddd0;border-top:4px solid #b8962e;border-radius:4px;padding:14px 14px 12px;font-family:system-ui,sans-serif}
@@ -117,7 +132,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
   <div class="hero-brand">COLLECTOR'S LITTLE HELPER™ &nbsp;·&nbsp; COMMUNITY EDITION</div>
   <h1>A coin catalogue starter kit<br>for <em>every</em> collector</h1>
   <div class="hero-sub">Spreadsheet template · AI-assisted entry form · Quick start guide · Curated resources &amp; references</div>
-  <div class="hero-version" style="font-size:14px;opacity:1;margin-bottom:10px">New here? <a href="CLH_Welcome_Video.mp4" style="color:var(--gold);font-weight:600;text-decoration:underline">Watch the 1-minute welcome</a></div>
+  <div class="hero-version" style="font-size:14px;opacity:1;margin-bottom:10px">New here? <a href="#videos" style="color:var(--gold);font-weight:600;text-decoration:underline">Watch the 90-second welcome</a> · <a href="#videos" style="color:var(--gold);text-decoration:underline">All how-to videos</a></div>
   <div class="hero-version">Version 1.7.1 — December 2026</div>
   <div class="hero-version" style="font-size:12.5px;opacity:.9;margin-top:-6px">On an iPad or iPhone? Use the Entry Form online (a downloaded copy can't run its buttons there). Already on v1.7? Just download the new Entry Form; the new catalogue is optional (<a href="#upgrade171" style="color:inherit;text-decoration:underline">what's new in v1.7.1</a>). On v1.6 or earlier? Download all four files: your coins move across in one copy and paste (<a href="#upgrade17" style="color:inherit;text-decoration:underline">Upgrading from v1.6</a>).</div>
   <div class="hero-btns">
@@ -127,6 +142,36 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
   <a href="CLH_QuickStart_Guide.html" class="btn-secondary" download>⬇ Download the Quick Start Guide</a>
   <a href="CLH_Resources.html" class="btn-secondary" download>⬇ Download the Resources Guide</a>
 </div>
+</div>
+
+<!-- ══ VIDEOS ══ -->
+<div class="section" id="videos">
+  <div class="section-label">WATCH AND LEARN</div>
+  <h2>Short videos, in plain English</h2>
+  <p>Each one is a couple of minutes, with captions on screen and my voice over the top. Start with the welcome, then pick whatever you need.</p>
+  <div class="vid-grid">
+    <div class="vid-card start">
+      <video controls preload="none" playsinline poster="video-posters/CLH_Welcome_Video.jpg" aria-label="Welcome: why I built it"><source src="CLH_Welcome_Video.mp4" type="video/mp4"></video>
+      <div class="vid-body"><div class="vid-tag">Start here</div><div class="vid-title">Welcome: why I built it<span>1½ min</span></div><div class="vid-desc">My Dad’s collection, what the kit is, who it’s for, and where to start.</div><div class="vid-link"><a href="CLH_Welcome_Video.mp4">Open the video on its own</a></div></div>
+    </div>
+    <div class="vid-card ">
+      <video controls preload="none" playsinline poster="video-posters/CLH_First_Coin_Video.jpg" aria-label="Your first coin"><source src="CLH_First_Coin_Video.mp4" type="video/mp4"></video>
+      <div class="vid-body"><div class="vid-tag">Stage 1 · Record</div><div class="vid-title">Your first coin<span>2½ min</span></div><div class="vid-desc">Fill in the Entry Form, check the row, paste it into the catalogue and save. With or without an AI.</div><div class="vid-link"><a href="CLH_First_Coin_Video.mp4">Open the video on its own</a></div></div>
+    </div>
+    <div class="vid-card ">
+      <video controls preload="none" playsinline poster="video-posters/CLH_Update_Remove_Video.jpg" aria-label="Updating or removing a coin"><source src="CLH_Update_Remove_Video.mp4" type="video/mp4"></video>
+      <div class="vid-body"><div class="vid-tag">Stage 1 · Record</div><div class="vid-title">Updating or removing a coin<span>1¾ min</span></div><div class="vid-desc">Change a coin with the Update a Coin tab, mark one as Sold, or clear a row added by mistake.</div><div class="vid-link"><a href="CLH_Update_Remove_Video.mp4">Open the video on its own</a></div></div>
+    </div>
+    <div class="vid-card ">
+      <video controls preload="none" playsinline poster="video-posters/CLH_INDEX_Tour_Video.jpg" aria-label="The INDEX tour"><source src="CLH_INDEX_Tour_Video.mp4" type="video/mp4"></video>
+      <div class="vid-body"><div class="vid-tag">Stage 2 · Understand</div><div class="vid-title">The INDEX tour<span>2 min</span></div><div class="vid-desc">What the totals tell you: owned, wanted, cost and value, and where to look next.</div><div class="vid-link"><a href="CLH_INDEX_Tour_Video.mp4">Open the video on its own</a></div></div>
+    </div>
+    <div class="vid-card ">
+      <video controls preload="none" playsinline poster="video-posters/CLH_Filters_Video.jpg" aria-label="Finding coins with filters"><source src="CLH_Filters_Video.mp4" type="video/mp4"></video>
+      <div class="vid-body"><div class="vid-tag">Stage 2 · Understand</div><div class="vid-title">Finding coins with filters<span>1 min</span></div><div class="vid-desc">See just the coins you want, like your Wanted list, without changing a thing. And why sorting is off.</div><div class="vid-link"><a href="CLH_Filters_Video.mp4">Open the video on its own</a></div></div>
+    </div>
+  </div>
+  <p class="vid-soon">Coming later: importing a spreadsheet you already have, and the estate report.</p>
 </div>
 
 <!-- ══ WHAT'S IN IT ══ -->
@@ -143,9 +188,9 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
     &nbsp;&nbsp;
     <a href="CLH_Resources.html" download style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">⬇ Resources Guide</a>
   </p>
-  <p style="font-size:13px;color:var(--mid);margin-top:-4px"><strong style="color:var(--navy)">New to spreadsheets, or just want it on paper?</strong> Print the one-page <a href="CLH_First_Coin_Guide.pdf" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">First Coin guide (PDF)</a>: your first coin, step by step, with or without an AI. Or watch the <a href="CLH_First_Coin_Video.mp4" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">two-and-a-half-minute First Coin video</a> (voiceover and captions).</p>
-  <p style="font-size:13px;color:var(--mid);margin-top:-4px"><strong style="color:var(--navy)">Got a few coins in?</strong> Watch the <a href="CLH_INDEX_Tour_Video.mp4" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">two-minute INDEX tour</a>: what the totals tell you, and where to look next.</p>
-  <p style="font-size:13px;color:var(--mid);margin-top:-4px"><strong style="color:var(--navy)">Need to change or remove a coin?</strong> Watch the <a href="CLH_Update_Remove_Video.mp4" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">two-minute update and remove video</a>. <strong style="color:var(--navy)">Looking for something?</strong> The <a href="CLH_Filters_Video.mp4" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">one-minute filters video</a> shows how to see just the coins you want.</p>
+  <p style="font-size:13px;color:var(--mid);margin-top:-4px"><strong style="color:var(--navy)">New to spreadsheets, or just want it on paper?</strong> Print the one-page <a href="CLH_First_Coin_Guide.pdf" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">First Coin guide (PDF)</a>: your first coin, step by step, with or without an AI. Or see the <a href="#videos" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">how-to videos</a> above.</p>
+  
+  
   <div class="file-grid">
     <div class="file-card">
       <div class="file-num">FILE 1</div>
@@ -175,7 +220,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
   <div class="section-label">THE COLLECTOR'S JOURNEY</div>
   <h2>Start small. Go further when you're ready.</h2>
   <div class="journey" role="list" aria-label="The collector's journey, four optional stages">
-  <div class="j-stage" role="listitem"><div class="j-num">STAGE 1</div><div class="j-name">Record</div><div class="j-what">Get your coins into one list, a few at a time.</div><div class="j-tools">Entry Form, Check &amp; Copy<br><i>Planned: import an existing spreadsheet</i></div></div>
+  <div class="j-stage" role="listitem"><div class="j-num">STAGE 1</div><div class="j-name">Record</div><div class="j-what">Get your coins into one list, a few at a time.</div><div class="j-tools">Entry Form, Check &amp; Copy<br><a href="CLH_First_Coin_Video.mp4" style="color:#8a7020">First coin video</a> · <a href="CLH_Update_Remove_Video.mp4" style="color:#8a7020">Update video</a><br><i>Planned: import an existing spreadsheet</i></div></div>
   <div class="j-stage" role="listitem"><div class="j-num">STAGE 2</div><div class="j-name">Understand</div><div class="j-what">See what you have, what it cost, and where the gaps are.</div><div class="j-tools">INDEX totals, filters, the no-value flag<br><a href="CLH_INDEX_Tour_Video.mp4" style="color:#8a7020">Watch the INDEX tour</a> · <a href="CLH_Filters_Video.mp4" style="color:#8a7020">Filters video</a></div></div>
   <div class="j-stage" role="listitem"><div class="j-num">STAGE 3</div><div class="j-name">Organise</div><div class="j-what">Know where every coin is, and match each one to its record.</div><div class="j-tools">Storage Location, fixed Item IDs<br><i>Planned: printable labels</i></div></div>
   <div class="j-stage" role="listitem"><div class="j-num">STAGE 4</div><div class="j-name">Protect &amp; pass on</div><div class="j-what">A record your family, executor or insurer can actually use.</div><div class="j-tools">Backups, values with their source<br><i>Planned: estate report</i></div></div>
