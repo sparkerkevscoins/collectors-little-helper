@@ -111,7 +111,6 @@ See [`LICENSE`](LICENSE) for the full licence text.
 
 **Kevin Burdette — Sparker Kev's Coins**  
 Brisbane, Australia  
-sparkerkevscoins@gmail.com  
-+61 (0)438 820 469
+sparkerkevscoins@gmail.com
 
 For permissions beyond the scope of this licence, or to report issues with the kit, please get in touch.
