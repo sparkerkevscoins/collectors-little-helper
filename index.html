@@ -109,6 +109,27 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
 .vid-soon{margin-top:16px;font-family:system-ui,sans-serif;font-size:12.5px;color:#7a8ba0}
 @media(max-width:640px){.vid-grid{grid-template-columns:1fr}}
 
+/* Simpler landing page (Dec 2026) */
+.jump{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--rule);display:flex;justify-content:center;flex-wrap:wrap;gap:4px 18px;padding:10px 16px;font-family:system-ui,sans-serif;font-size:13px}
+.jump a{color:var(--navy);text-decoration:none;font-weight:600}
+.jump a:hover{color:var(--gold)}
+.section{scroll-margin-top:48px}
+.vid-grid{grid-template-columns:repeat(4,1fr)}
+.vid-card.start{grid-column:1 / -1;flex-direction:row}
+.vid-card.start video{width:58%;flex:none}
+.vid-card.start .vid-body{padding:18px 20px}
+.vid-card:not(.start) .vid-desc{font-size:12.5px}
+.vid-card:not(.start) .vid-title{font-size:14px}
+@media(max-width:900px){.vid-grid{grid-template-columns:repeat(2,1fr)}.vid-card.start{flex-direction:column}.vid-card.start video{width:100%}}
+@media(max-width:640px){.vid-grid{grid-template-columns:1fr}}
+details.stuck,details.older{margin-top:24px;border:1px solid var(--rule);border-radius:3px;background:#fff}
+details.stuck>summary,details.older>summary{cursor:pointer;padding:12px 16px;font-family:system-ui,sans-serif;font-weight:700;color:var(--navy);font-size:14px}
+details.stuck[open]>summary,details.older[open]>summary{border-bottom:1px solid var(--rule)}
+details.stuck .stuck-table,details.older .version-table{margin:0}
+.upgrade-box{margin-top:20px;background:#f6f1e3;border-left:4px solid var(--gold);padding:14px 18px;font-family:system-ui,sans-serif;font-size:13px;line-height:1.6}
+.upgrade-box p{max-width:none;margin:0 0 8px;color:#333}
+.upgrade-title{font-weight:700;color:var(--navy);margin-bottom:6px;font-size:14px}
+
 /* Collector's journey (v1.7.1) */
 .journey{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 8px;counter-reset:j}
 .journey .j-stage{position:relative;background:#fff;border:1px solid #e3ddd0;border-top:4px solid #b8962e;border-radius:4px;padding:14px 14px 12px;font-family:system-ui,sans-serif}
@@ -134,7 +155,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
   <div class="hero-sub">Spreadsheet template · AI-assisted entry form · Quick start guide · Curated resources &amp; references</div>
   <div class="hero-version" style="font-size:14px;opacity:1;margin-bottom:10px">New here? <a href="#videos" style="color:var(--gold);font-weight:600;text-decoration:underline">Watch the 90-second welcome</a> · <a href="#videos" style="color:var(--gold);text-decoration:underline">All how-to videos</a></div>
   <div class="hero-version">Version 1.7.1 — December 2026</div>
-  <div class="hero-version" style="font-size:12.5px;opacity:.9;margin-top:-6px">On an iPad or iPhone? Use the Entry Form online (a downloaded copy can't run its buttons there). Already on v1.7? Just download the new Entry Form; the new catalogue is optional (<a href="#upgrade171" style="color:inherit;text-decoration:underline">what's new in v1.7.1</a>). On v1.6 or earlier? Download all four files: your coins move across in one copy and paste (<a href="#upgrade17" style="color:inherit;text-decoration:underline">Upgrading from v1.6</a>).</div>
+  <div class="hero-version" style="font-size:12.5px;opacity:.9;margin-top:-6px">On an iPad or iPhone? Use the Entry Form online. Already using the kit? <a href="#upgrade" style="color:inherit;text-decoration:underline">How to upgrade</a>.</div>
   <div class="hero-btns">
   <a href="CLH_Catalogue.xlsx" class="btn-download" download>⬇ Download the Catalogue</a>
   <a href="CLH_Entry_Form.html" class="btn-secondary" download>⬇ Download the Entry Form</a>
@@ -143,6 +164,8 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
   <a href="CLH_Resources.html" class="btn-secondary" download>⬇ Download the Resources Guide</a>
 </div>
 </div>
+
+<nav class="jump" aria-label="On this page"><a href="#videos">Videos</a><a href="#kit">Get the kit</a><a href="#journey">The journey</a><a href="#how">How it works</a><a href="#whatsnew">What's new</a><a href="#about">About</a></nav>
 
 <!-- ══ VIDEOS ══ -->
 <div class="section" id="videos">
@@ -175,7 +198,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
 </div>
 
 <!-- ══ WHAT'S IN IT ══ -->
-<div class="section">
+<div class="section" id="kit">
   <div class="section-label">WHAT'S IN THE KIT</div>
   <h2>Four files. Everything you need to get started.</h2>
   <p>Download all four files and save them to the same folder on your computer. Start with the Quick Start Guide — it explains the system. Then read the Resources Guide for Kev's personal story and curated list of trusted sources, communities and dealers.</p>
@@ -216,7 +239,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
 </div>
 
 <!-- ══ JOURNEY ══ -->
-<div class="section">
+<div class="section" id="journey">
   <div class="section-label">THE COLLECTOR'S JOURNEY</div>
   <h2>Start small. Go further when you're ready.</h2>
   <div class="journey" role="list" aria-label="The collector's journey, four optional stages">
@@ -229,7 +252,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
 </div>
 
 <!-- ══ HOW IT WORKS ══ -->
-<div class="section">
+<div class="section" id="how">
   <div class="section-label">HOW IT WORKS</div>
   <h2>Five steps to add a coin</h2>
   <div class="steps">
@@ -259,15 +282,17 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
       <p><span class="where">Your spreadsheet app</span><br>Save (Ctrl+S / Cmd+S) and keep a copy somewhere other than this computer.</p>
     </div>
   </div>
-  <h3 style="margin-top:28px;color:var(--navy);font-size:16px">Stuck?</h3>
+  <details class="stuck">
+  <summary>Stuck? Quick answers to 15 common questions</summary>
   <table class="stuck-table"><tr><th>If this happens…</th><th>Do this</th></tr><tr><td>I don't know some of the details</td><td>Leave them blank. The AI fills only what it's sure of. For research, see the Resources page.</td></tr><tr><td>I'd rather not use an AI</td><td>On the New Entry tab, fill in the form and click <b>Check Without AI</b> instead of Generate Entry. It checks your entry against the catalogue's lists and gives you a row for Holdings. You won't get the AI's help with gaps, and that's fine. You can also type straight into Holdings: the dropdowns do most of the work.</td></tr><tr><td>The AI's reply has no grey code box, or the checker finds no entries</td><td>Ask the AI: <i>“Please resend each entry inside a code block, with every field on its own line as Field name: value.”</i></td></tr><tr><td>Check &amp; Copy shows red cells</td><td>Fix the value in the box and click Check again — or copy anyway and correct that cell in the spreadsheet. Any field the AI left out is left blank — you'll see a note.</td></tr><tr><td>Excel says the cell is protected</td><td>You clicked a grey column. Click column B of an empty row and paste again.</td></tr><tr><td>Item ID or another grey column is blank</td><td>Item ID needs Country, Year and Title. Currency and Full Denomination need Denomination. The value columns need Acq. Price or Est. Value.</td></tr><tr><td>I need to change a coin I've already added</td><td>Entry Form → Update a Coin tab. Paste in the coin's row from Holdings, change it yourself or with the AI, then paste the updated row back over the same row at column B.</td></tr><tr><td>I need to remove a coin, or the example in row 2</td><td>Sold or given away: change its Status to Sold. Added by mistake: select its cells from B to AF and press Delete. Select the cells, not the whole row, which is protected.</td></tr><tr><td>The Entry Form's buttons don't work on my iPad or iPhone</td><td>Use the online Entry Form in Safari: sparkerkevscoins.github.io/collectors-little-helper/CLH_Entry_Form.html. A downloaded copy opened from Files can't run its buttons. Nothing you type is sent anywhere.</td></tr><tr><td>I want to see only some coins (Wanted, one country, one denomination)</td><td>Use the filter arrows on the Holdings header row: you can filter on any column, and filtering changes nothing. Sorting is switched off on purpose: allowing it would mean unlocking the grey columns, and then a row pasted one column out could overwrite your formulas. To see your coins in a different order, copy Holdings into a new workbook and sort the copy.</td></tr><tr><td>Can I write the Item ID on a coin's holder?</td><td>Yes. Each Item ID is fixed to its row, so it doesn't change when you add, update or clear other coins.</td></tr><tr><td>My coin is pre-decimal or from another country</td><td>Type the denomination as a word: Penny, Florin, Half Crown, or as it's written on the coin (10 Pfennig). Decimal coins stay as numbers: 2 for $2, 0.5 for 50c.</td></tr><tr><td>I have a mint or proof set</td><td>While it's intact, keep it as one row with Item Type <b>Set</b>: that's how sets are bought, priced and sold. If you'd rather list each coin, give each coin its own row with From Proof Set? = Yes and the set's name in Notes. Don't put a value on the set and on its coins as well, or INDEX counts it twice.</td></tr><tr><td>Where are my totals?</td><td>CLH_Catalogue.xlsx → INDEX tab.</td></tr><tr><td>What does a term mean?</td><td>Entry Form → Glossary &amp; Resources tab, or the Quick Reference in the Quick Start Guide.</td></tr></table>
+  </details>
   <p style="font-size:12.5px;color:var(--mid);margin-top:10px">The same steps and this table are in the Entry Form's <strong>How to Use</strong> tab, the <strong>Quick Start Guide</strong>, and the catalogue's <strong>START HERE</strong> tab.</p>
 </div>
 
 <!-- ══ VERSION LOG ══ -->
-<div class="section">
+<div class="section" id="whatsnew">
   <div class="section-label">VERSION HISTORY</div>
-  <h2>What's changed</h2>
+  <h2>What's new in v1.7.1</h2>
   <table class="version-table">
     <thead>
       <tr><th>Version</th><th>Date</th><th>Changes</th></tr>
@@ -281,10 +306,22 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
           <strong>Help where testers got stuck.</strong> Two new Stuck? answers (not using an AI; mint and proof sets, one row or many). A one-page printable <a href="CLH_First_Coin_Guide.pdf">First Coin guide</a>. A "sort before you value" step for inherited collections in the Quick Start Guide. And the collector's journey above, showing where the kit can take you.<br><br>
           <strong>Catalogue.</strong> New metals: Copper, Zinc Alloy, Silver (.500), Silver Plated and Gold (.9167), so pre-1947 silver, sovereigns and half sovereigns no longer need "Other". Exchange rates updated to the Reserve Bank of Australia's rates as at 4 December 2026.<br><br>
           <strong>Videos (added since release).</strong> Five short how-to videos in my voice, all in <a href="#videos">Watch and learn</a> at the top of this page: the welcome, your first coin, updating or removing a coin, the INDEX tour, and finding coins with filters.<br><br>
-          <strong>Fixes.</strong> The Purple Penny's website has closed; the Resources link now goes to their articles archive on the Australian Coin Collecting Blog. The "Check for updates" links in the Entry Form and Quick Start Guide work again. Every page loads much faster (the logo was 30 times bigger than it needed to be). The kit is now called the <strong>Community Edition</strong>.<br><br>
-          <strong id="upgrade171">Upgrading from v1.7?</strong> Nothing has moved. Download the new Entry Form. The new catalogue is optional: it adds the new metals and the December exchange rates. To move across, copy your Holdings rows from B to AF and paste them at column B of the new workbook.
+          <strong>Fixes.</strong> The Purple Penny's website has closed; the Resources link now goes to their articles archive on the Australian Coin Collecting Blog. The "Check for updates" links in the Entry Form and Quick Start Guide work again. Every page loads much faster (the logo was 30 times bigger than it needed to be). The kit is now called the <strong>Community Edition</strong>.
         </td>
       </tr>
+    </tbody>
+  </table>
+
+  <div class="upgrade-box" id="upgrade">
+    <div class="upgrade-title">Upgrading?</div>
+    <p id="upgrade171"><strong>From v1.7:</strong> Nothing has moved. Download the new Entry Form. The new catalogue is optional: it adds the new metals and the December exchange rates. To move across, copy your Holdings rows from B to AF and paste them at column B of the new workbook.</p>
+    <p id="upgrade17"><strong>From v1.6:</strong> Nothing has moved. Download the new catalogue and Entry Form, copy your Holdings rows from B to AF, and paste them at column B of the new workbook. The v1.7 Entry Form also works with a v1.6 catalogue.</p>
+    <p id="upgrade16"><strong>From v1.5:</strong> Download the new catalogue and Entry Form together (the current Entry Form needs a v1.6 or later catalogue). The input columns B–AC haven't moved, so copy your Holdings rows from B to AC and paste them at column B of the new workbook. The new graded-coin columns are AD–AF, and the grey calculated columns are now AG–AJ.</p>
+  </div>
+  <details class="older">
+    <summary>Earlier versions (1.7 back to 1.0)</summary>
+    <table class="version-table">
+      <tbody>
       <tr>
         <td><strong>1.7</strong></td>
         <td>Nov 2026</td>
@@ -292,8 +329,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
           <strong>Room for bigger collections.</strong> The catalogue now holds 5,000 coins, sets or notes (it was 2,000). Several testers' collections were already past 2,000.<br><br>
           <strong>Item IDs that stay put.</strong> Each coin's Item ID is now fixed to its row, so it no longer changes when you add, update or clear other coins. It's safe to write on a flip, capsule or bag. Your IDs may change once when you move to v1.7. (In Google Sheets, which ignores the sheet protection, don't sort the Holdings tab itself: use a filter view, or sort a copy.)<br><br>
           <strong>Filters work.</strong> The arrows on the Holdings header row now filter while the sheet stays protected: show only your Wanted coins, one country, or one denomination. Filtering changes nothing. Sorting stays switched off on purpose: allowing it would mean unlocking the grey columns, and then a row pasted one column out (at A instead of B) could overwrite your formulas. To see your coins in a different order, copy Holdings into a new workbook and sort the copy.<br><br>
-          <strong>Pre-decimal and world coins.</strong> Denomination can now be a name as well as a number: Penny, Threepence, Florin, Half Crown and so on for pre-decimal coins, or as written on the coin for countries not in the list (e.g. 10 Pfennig). Full Denomination shows it, the Entry Form and AI instructions accept it, and titles use it (e.g. <em>1943 Australia Penny</em>).<br><br>
-          <strong id="upgrade17">Upgrading from v1.6?</strong> Nothing has moved. Download the new catalogue and Entry Form, copy your Holdings rows from B to AF, and paste them at column B of the new workbook. The v1.7 Entry Form also works with a v1.6 catalogue.
+          <strong>Pre-decimal and world coins.</strong> Denomination can now be a name as well as a number: Penny, Threepence, Florin, Half Crown and so on for pre-decimal coins, or as written on the coin for countries not in the list (e.g. 10 Pfennig). Full Denomination shows it, the Entry Form and AI instructions accept it, and titles use it (e.g. <em>1943 Australia Penny</em>).
         </td>
       </tr>
       <tr>
@@ -306,8 +342,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
           <strong>Ready for Canadian collections.</strong> New metals: Nickel, Nickel-plated Steel, Multi-ply Plated Steel, Aureate (bronze-plated nickel), Bi-metallic (other), Silver (.9999) and Gold (.9999). New packaging: Folder / Set Pack. The glossary has a Canadian section (RCM, loonie, toonie, Specimen, Maple Leaf, Charlton) and entries for certified grades, ICCS and cert numbers.<br><br>
           <strong>New in the Quick Start Guide:</strong> three plain-English sections with tables and simple graphics: Know what you're looking at (circulating, uncirculated and proof; reading a mintage figure; coins as gifts), Looking after your coins (what damages coins, handling, choosing a holder, storage, records and insurance), and Inherited a collection? (first steps, and the four "values" you'll hear quoted).<br><br><br><br>
           <strong>Fix (1 Nov):</strong> the INDEX tab's value totals now calculate in current versions of Excel, which were showing #VALUE!. If you started a catalogue before 1 Nov, download the new catalogue and copy your Holdings rows across (B to AF). Since then: the Entry Form can be used online (for iPad and iPhone, where a downloaded copy can't run its buttons), and the example coin in row 2 now says how to clear it (deleting rows is blocked by the sheet protection), and the Stuck? table explains how to remove a coin.<br><br>
-          <strong>Also:</strong> dates copied from Excel in any common format (16/10/2026, 16-Oct-26) are read correctly. Sterling &amp; Currency's location (Fremantle) and web address corrected.<br><br>
-          <strong id="upgrade16">Upgrading from v1.5?</strong> Download the new catalogue and Entry Form together (the v1.6 form needs the v1.6 catalogue). The input columns B–AC haven't moved, so copy your Holdings rows from B to AC and paste them at column B of the new workbook. The new graded-coin columns are AD–AF, and the grey calculated columns are now AG–AJ.
+          <strong>Also:</strong> dates copied from Excel in any common format (16/10/2026, 16-Oct-26) are read correctly. Sterling &amp; Currency's location (Fremantle) and web address corrected.
         </td>
       </tr>
       <tr>
@@ -321,7 +356,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
           <strong>Form fixes:</strong> every coin added with <em>+ Add Another Coin</em> now has the same hints and title guide as the first; removing a coin mid-batch no longer drops the coins after it; and the Update Existing tab's Generate Update button now works and tells you exactly which column to change.<br><br>
           <strong>Resources page rebuilt:</strong> eight sections became five, in the order you'll need them (Just Getting Started, Find Your People, Research &amp; Value, Buying Coins, Go Deeper). There's now a short intro with the full story one tap away, three quick picks for anyone short on time, jump buttons to each section, and compact entries tagged Kev's pick, Free or Brisbane. New: Protecting Your Collection, Voices Worth Following, and a few trusted dealers and suppliers.<br><br>
           <strong>iPad and preview fix:</strong> the Resources sections and the Entry Form's How to Use steps now open without JavaScript, so they work in Files, Mail, Drive and Teams previews. Printing the Resources page prints every section. In a preview that switches off scripts, the Entry Form now says so and explains how to open it in Safari or Chrome, instead of showing a welcome box that couldn't be closed.<br><br>
-          <strong>Upgrading from v1.4?</strong> Column positions have changed, so copy your data across in blocks — see the instructions in the new workbook's START HERE tab (section ⑦).
+          <strong>From v1.4?</strong> Column positions have changed, so copy your data across in blocks — see the instructions in the new workbook's START HERE tab (section ⑦).
         </td>
       </tr>
       <tr>
@@ -330,7 +365,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
         <td>
           <strong>Preferred currency field added to START HERE.</strong> Choose your reporting currency (AUD, GBP, CAD, NZD, USD, EUR, SBD) — Holdings and the INDEX summary report convert and relabel automatically. Defaults to AUD; nothing changes if you leave it as-is.<br><br>
           <strong>Bug fix:</strong> the Acq. Cost (AUD) column was incorrectly calculating from Est. Value instead of Acq. Price, so both columns showed the same figure. This is now corrected.<br><br>
-          <strong>Upgrading from v1.3 or earlier?</strong> No data migration required for the form, guide or resources files. For the workbook: if you already have coins entered, the Acq. Cost fix and the new currency field both need to be added to your existing file by hand — copy row 9 and the Lists!O:Q columns from the new workbook into yours, and re-copy the corrected Acq. Cost formula (Holdings column AE) down your existing rows. If you're not fussed about either change, your current workbook keeps working exactly as it does now.
+          <strong>From v1.3 or earlier?</strong> No data migration required for the form, guide or resources files. For the workbook: if you already have coins entered, the Acq. Cost fix and the new currency field both need to be added to your existing file by hand — copy row 9 and the Lists!O:Q columns from the new workbook into yours, and re-copy the corrected Acq. Cost formula (Holdings column AE) down your existing rows. If you're not fussed about either change, your current workbook keeps working exactly as it does now.
         </td>
       </tr>
       <tr>
@@ -338,7 +373,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
         <td>Sep 2026</td>
         <td>
           <strong>PNC Issue No. field added to Holdings tab</strong> (col S — between CoA Number and Mintmark Ref). Captures the sequential RAM issue number unique to each PNC release, cross-referenceable against the McDonald guide.<br><br>
-          <strong>Upgrading from v1.2 or earlier?</strong> No data migration required — download the new workbook and copy your Holdings rows across. The new PNC Issue No. column is optional and blank by default.
+          <strong>From v1.2 or earlier?</strong> No data migration required — download the new workbook and copy your Holdings rows across. The new PNC Issue No. column is optional and blank by default.
         </td>
       </tr>
       <tr>
@@ -346,7 +381,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
         <td>Sep 2026</td>
         <td>
           <strong>Collection Summary Report added to INDEX tab.</strong> Five auto-updating sections: Collection Overview (status counts, est. value, acq. cost, gain/loss), Value Analysis (valued vs unvalued items), Owned by Country, Owned by Item Type, Owned by Grade.<br><br>
-          <strong>Upgrading from v1.1 or earlier?</strong> No data migration required — download the new workbook, copy your Holdings rows across and paste them in. The report populates automatically. Alternatively, copy just the INDEX tab from the new workbook into your existing one.
+          <strong>From v1.1 or earlier?</strong> No data migration required — download the new workbook, copy your Holdings rows across and paste them in. The report populates automatically. Alternatively, copy just the INDEX tab from the new workbook into your existing one.
         </td>
       </tr>
       <tr>
@@ -382,8 +417,10 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
         <td>Sep 2026</td>
         <td>Initial release. Three-file starter kit: protected Excel catalogue, AI-assisted entry form with accordion How to Use, comprehensive glossary including storage/grading terms and all common Australian mintmarks, 10 ranked research sources.</td>
       </tr>
-    </tbody>
-  </table>
+      </tbody>
+    </table>
+  </details>
+
   <p style="margin-top:12px;font-size:12px;color:var(--silver)">Download links above always point to the current version. Check back here for updates.</p>
   <div style="background:#f8f6f0;border:1px solid var(--rule);padding:14px 16px;border-radius:3px;margin-top:12px;font-size:12px;color:var(--mid);line-height:1.8">
     <strong style="color:var(--navy)">Versioning convention:</strong><br>
@@ -393,7 +430,7 @@ p{max-width:640px;color:var(--mid);margin-bottom:12px}
 </div>
 
 <!-- ══ ABOUT ══ -->
-<div class="section">
+<div class="section" id="about">
   <div class="section-label">ABOUT THIS KIT</div>
   <h2>Built by a collector, for collectors</h2>
   <p>Collector's Little Helper™ grew out of a personal project to build a comprehensive digital catalogue of an inherited Australian coin collection — covering everything from pre-decimal pennies to modern RAM commemoratives and C-mintmark releases.</p>
