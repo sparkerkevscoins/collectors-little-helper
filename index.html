@@ -130,6 +130,10 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
 .upgrade-box p{max-width:none;margin:0 0 8px;color:#333}
 .upgrade-title{font-weight:700;color:var(--navy);margin-bottom:6px;font-size:14px}
 
+.file-dl{display:inline-block;margin-top:12px;background:var(--navy);color:#fff;font-family:system-ui,sans-serif;font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:3px;text-decoration:none}
+.file-dl:hover{background:var(--gold);color:var(--navy)}
+.vid-card:not(.start) .vid-link{display:none}
+
 /* Collector's journey (v1.7.1) */
 .journey{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 8px;counter-reset:j}
 .journey .j-stage{position:relative;background:#fff;border:1px solid #e3ddd0;border-top:4px solid #b8962e;border-radius:4px;padding:14px 14px 12px;font-family:system-ui,sans-serif}
@@ -157,11 +161,8 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
   <div class="hero-version">Version 1.7.1 — December 2026</div>
   <div class="hero-version" style="font-size:12.5px;opacity:.9;margin-top:-6px">On an iPad or iPhone? Use the Entry Form online. Already using the kit? <a href="#upgrade" style="color:inherit;text-decoration:underline">How to upgrade</a>.</div>
   <div class="hero-btns">
-  <a href="CLH_Catalogue.xlsx" class="btn-download" download>⬇ Download the Catalogue</a>
-  <a href="CLH_Entry_Form.html" class="btn-secondary" download>⬇ Download the Entry Form</a>
+  <a href="#kit" class="btn-download">⬇ Download the kit (4 files)</a>
   <a href="CLH_Entry_Form.html" class="btn-secondary">▶ Use the Entry Form online</a>
-  <a href="CLH_QuickStart_Guide.html" class="btn-secondary" download>⬇ Download the Quick Start Guide</a>
-  <a href="CLH_Resources.html" class="btn-secondary" download>⬇ Download the Resources Guide</a>
 </div>
 </div>
 
@@ -179,19 +180,19 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
     </div>
     <div class="vid-card ">
       <video controls preload="none" playsinline poster="video-posters/CLH_First_Coin_Video.jpg" aria-label="Your first coin"><source src="CLH_First_Coin_Video.mp4" type="video/mp4"></video>
-      <div class="vid-body"><div class="vid-tag">Stage 1 · Record</div><div class="vid-title">Your first coin<span>2½ min</span></div><div class="vid-desc">Fill in the Entry Form, check the row, paste it into the catalogue and save. With or without an AI.</div><div class="vid-link"><a href="CLH_First_Coin_Video.mp4">Open the video on its own</a></div></div>
+      <div class="vid-body"><div class="vid-tag">Stage 1 · Record</div><div class="vid-title">Your first coin<span>2½ min</span></div><div class="vid-desc">Add a coin, check it and paste it in, with or without an AI.</div><div class="vid-link"><a href="CLH_First_Coin_Video.mp4">Open the video on its own</a></div></div>
     </div>
     <div class="vid-card ">
       <video controls preload="none" playsinline poster="video-posters/CLH_Update_Remove_Video.jpg" aria-label="Updating or removing a coin"><source src="CLH_Update_Remove_Video.mp4" type="video/mp4"></video>
-      <div class="vid-body"><div class="vid-tag">Stage 1 · Record</div><div class="vid-title">Updating or removing a coin<span>2 min</span></div><div class="vid-desc">Change a coin with the Update a Coin tab, mark one as Sold, or clear a row added by mistake.</div><div class="vid-link"><a href="CLH_Update_Remove_Video.mp4">Open the video on its own</a></div></div>
+      <div class="vid-body"><div class="vid-tag">Stage 1 · Record</div><div class="vid-title">Updating or removing a coin<span>2 min</span></div><div class="vid-desc">Change a coin, mark one Sold, or clear a mistake.</div><div class="vid-link"><a href="CLH_Update_Remove_Video.mp4">Open the video on its own</a></div></div>
     </div>
     <div class="vid-card ">
       <video controls preload="none" playsinline poster="video-posters/CLH_INDEX_Tour_Video.jpg" aria-label="The INDEX tour"><source src="CLH_INDEX_Tour_Video.mp4" type="video/mp4"></video>
-      <div class="vid-body"><div class="vid-tag">Stage 2 · Understand</div><div class="vid-title">The INDEX tour<span>2 min</span></div><div class="vid-desc">What the totals tell you: owned, wanted, cost and value, and where to look next.</div><div class="vid-link"><a href="CLH_INDEX_Tour_Video.mp4">Open the video on its own</a></div></div>
+      <div class="vid-body"><div class="vid-tag">Stage 2 · Understand</div><div class="vid-title">The INDEX tour<span>2 min</span></div><div class="vid-desc">What your totals tell you, and where to look next.</div><div class="vid-link"><a href="CLH_INDEX_Tour_Video.mp4">Open the video on its own</a></div></div>
     </div>
     <div class="vid-card ">
       <video controls preload="none" playsinline poster="video-posters/CLH_Filters_Video.jpg" aria-label="Finding coins with filters"><source src="CLH_Filters_Video.mp4" type="video/mp4"></video>
-      <div class="vid-body"><div class="vid-tag">Stage 2 · Understand</div><div class="vid-title">Finding coins with filters<span>1 min</span></div><div class="vid-desc">See just the coins you want, like your Wanted list, without changing a thing. And why sorting is off.</div><div class="vid-link"><a href="CLH_Filters_Video.mp4">Open the video on its own</a></div></div>
+      <div class="vid-body"><div class="vid-tag">Stage 2 · Understand</div><div class="vid-title">Finding coins with filters<span>1 min</span></div><div class="vid-desc">See just the coins you want, without changing a thing.</div><div class="vid-link"><a href="CLH_Filters_Video.mp4">Open the video on its own</a></div></div>
     </div>
   </div>
   <p class="vid-soon">Coming later: importing a spreadsheet you already have, and the estate report.</p>
@@ -201,16 +202,7 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
 <div class="section" id="kit">
   <div class="section-label">WHAT'S IN THE KIT</div>
   <h2>Four files. Everything you need to get started.</h2>
-  <p>Download all four files and save them to the same folder on your computer. Start with the Quick Start Guide — it explains the system. Then read the Resources Guide for Kev's personal story and curated list of trusted sources, communities and dealers.</p>
-  <p style="font-size:13px;color:var(--mid)">
-    <a href="CLH_Catalogue.xlsx" download style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">⬇ Catalogue (Excel)</a>
-    &nbsp;&nbsp;
-    <a href="CLH_Entry_Form.html" download style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">⬇ Entry Form</a>
-    &nbsp;&nbsp;
-    <a href="CLH_QuickStart_Guide.html" download style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">⬇ Quick Start Guide</a>
-    &nbsp;&nbsp;
-    <a href="CLH_Resources.html" download style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">⬇ Resources Guide</a>
-  </p>
+  <p>Download all four files below and save them to the same folder on your computer. Start with the Quick Start Guide — it explains the system. Then read the Resources Guide for Kev's personal story and curated list of trusted sources, communities and dealers.</p>
   <p style="font-size:13px;color:var(--mid);margin-top:-4px"><strong style="color:var(--navy)">New to spreadsheets, or just want it on paper?</strong> Print the one-page <a href="CLH_First_Coin_Guide.pdf" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">First Coin guide (PDF)</a>: your first coin, step by step, with or without an AI. Or see the <a href="#videos" style="color:var(--navy);font-weight:600;border-bottom:1px solid var(--gold);text-decoration:none">how-to videos</a> above.</p>
   
   
@@ -219,21 +211,25 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
       <div class="file-num">FILE 1</div>
       <div class="file-name"><a href="CLH_Catalogue.xlsx" download style="color:var(--navy);text-decoration:none;border-bottom:1px solid var(--navy)">CLH_Catalogue.xlsx</a></div>
       <div class="file-desc">Your master database. Works in Microsoft Excel, Google Sheets, LibreOffice, and Apple Numbers. Protected to prevent accidental edits. Auto-calculates totals and item IDs.</div>
+      <a href="CLH_Catalogue.xlsx" class="file-dl" download>⬇ Download</a>
     </div>
     <div class="file-card gold">
       <div class="file-num">FILE 2</div>
       <div class="file-name"><a href="CLH_Entry_Form.html" download style="color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold)">CLH_Entry_Form.html</a></div>
       <div class="file-desc">Open in any browser. Describe a coin, generate a structured entry, and paste it to Claude or another AI assistant. The AI completes missing details and the form checks its reply, giving you a row that pastes directly into your spreadsheet. You can also update coins you've already added.</div>
+      <a href="CLH_Entry_Form.html" class="file-dl" download>⬇ Download</a>
     </div>
     <div class="file-card teal">
       <div class="file-num">FILE 3</div>
       <div class="file-name"><a href="CLH_QuickStart_Guide.html" download style="color:var(--navy);text-decoration:none;border-bottom:1px solid var(--teal)">CLH_QuickStart_Guide.html</a></div>
       <div class="file-desc">Print it or keep it on screen. Covers the naming convention, field guide, the five steps to add a coin, a glossary, and plain-English guides to finishes and mintage, caring for your coins, and inherited collections.</div>
+      <a href="CLH_QuickStart_Guide.html" class="file-dl" download>⬇ Download</a>
     </div>
     <div class="file-card" style="border-top-color:#8b1a1a">
       <div class="file-num">FILE 4</div>
       <div class="file-name"><a href="CLH_Resources.html" download style="color:var(--navy);text-decoration:none;border-bottom:1px solid #8b1a1a">CLH_Resources.html</a></div>
       <div class="file-desc">Kev's personal collecting story and a curated guide to the communities, dealers, books, YouTube channels and events he's found genuinely useful. The human side of the kit.</div>
+      <a href="CLH_Resources.html" class="file-dl" download>⬇ Download</a>
     </div>
   </div>
 </div>
