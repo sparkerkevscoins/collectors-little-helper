@@ -23,6 +23,8 @@ Version 1.7.1 — see the [version history](https://sparkerkevscoins.github.io/c
 | `CLH_Welcome_Video.mp4` | One-minute welcome: who the kit is for and where to start |
 | `CLH_First_Coin_Video.mp4` | The same, as a two-and-a-half-minute video with voiceover and captions |
 | `CLH_INDEX_Tour_Video.mp4` | Two-minute tour of the INDEX tab: what the totals tell you and where to look next |
+| `CLH_Update_Remove_Video.mp4` | Under two minutes: change a coin with the Update a Coin tab, mark one as Sold, or clear a row added by mistake |
+| `CLH_Filters_Video.mp4` | About a minute: find coins with the Holdings filter arrows, and why sorting is switched off |
 | `CLH_Resources.html` | Curated guide to trusted dealers, communities, books and research sources, plus the kit author's own collecting story |
 
 `index.html` is the live download page (hosted via GitHub Pages) — it's the site itself, not a file you save alongside the others.
