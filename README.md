@@ -4,7 +4,9 @@
 
 **Describe a coin → ask any AI assistant (or skip it) → check the entry → paste into your catalogue.**
 
-Version 1.7.1 — see the [version history](https://sparkerkevscoins.github.io/collectors-little-helper) for what's changed.
+Version 1.7.2 — see the [version history](https://sparkerkevscoins.github.io/collectors-little-helper) for what's changed.
+
+**Upgrading from v1.7.1?** Nothing has moved. The new catalogue is optional; it adds an INDEX section that breaks your owned coins down by denomination (unique coins, total coins and estimated value for 1c to $10, other values, and pre-decimal). To move across, copy your Holdings rows from B to AF and paste them at column B of the new workbook.
 
 **Upgrading from v1.7?** Nothing has moved: download the new Entry Form. The new catalogue is optional; it adds new metals (Copper, Zinc Alloy, Silver (.500), Silver Plated, Gold (.9167)) and December 2026 exchange rates. v1.7.1 also adds a Check Without AI button and a one-page printable First Coin guide (`CLH_First_Coin_Guide.pdf`).
 
