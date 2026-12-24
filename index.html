@@ -286,14 +286,21 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
 <!-- ══ VERSION LOG ══ -->
 <div class="section" id="whatsnew">
   <div class="section-label">VERSION HISTORY</div>
-  <h2>What's new in v1.7.1</h2>
+  <h2>What's new in v1.7.2</h2>
   <table class="version-table">
     <thead>
       <tr><th>Version</th><th>Date</th><th>Changes</th></tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>1.7.1</strong> <span class="version-badge">CURRENT</span></td>
+        <td><strong>1.7.2</strong> <span class="version-badge">CURRENT</span></td>
+        <td>Dec 2026</td>
+        <td>
+          <strong>Owned coins by denomination.</strong> The INDEX tab has a new section 6 that breaks your owned coins down by denomination: 1c, 2c, 5c, 10c, 20c, 50c, $1, $2, $5 and $10, plus other values and currencies, and pre-decimal and named denominations. For each one it shows how many unique coins you have, how many in total (counting Qty), and their estimated value. It reads Full Denomination, so 50c AUD is never mixed with 50p GBP. A tester asked for it, so thank you.
+        </td>
+      </tr>
+      <tr>
+        <td><strong>1.7.1</strong></td>
         <td>Dec 2026</td>
         <td>
           <strong>Easier first steps.</strong> New <strong>Check Without AI</strong> button on the New Entry tab: fill in the form and get a row for Holdings without using an AI at all. Before it writes the AI instructions, the form now checks the must-have fields (Item Type, Country, Year, Status, Qty) and tells you which are missing, instead of the checker finding out after the AI round trip. <strong>Clear</strong> buttons are now at the top of New Entry and Check &amp; Copy as well as the bottom.<br><br>
@@ -308,6 +315,7 @@ details.stuck .stuck-table,details.older .version-table{margin:0}
 
   <div class="upgrade-box" id="upgrade">
     <div class="upgrade-title">Upgrading?</div>
+    <p id="upgrade172"><strong>From v1.7.1:</strong> Nothing has moved, and your v1.7.1 catalogue and Entry Form keep working. The new catalogue is optional: it adds the INDEX section on owned coins by denomination. To move across, copy your Holdings rows from B to AF and paste them at column B of the new workbook.</p>
     <p id="upgrade171"><strong>From v1.7:</strong> Nothing has moved. Download the new Entry Form. The new catalogue is optional: it adds the new metals and the December exchange rates. To move across, copy your Holdings rows from B to AF and paste them at column B of the new workbook.</p>
     <p id="upgrade17"><strong>From v1.6:</strong> Nothing has moved. Download the new catalogue and Entry Form, copy your Holdings rows from B to AF, and paste them at column B of the new workbook. The v1.7 Entry Form also works with a v1.6 catalogue.</p>
     <p id="upgrade16"><strong>From v1.5:</strong> Download the new catalogue and Entry Form together (the current Entry Form needs a v1.6 or later catalogue). The input columns B–AC haven't moved, so copy your Holdings rows from B to AC and paste them at column B of the new workbook. The new graded-coin columns are AD–AF, and the grey calculated columns are now AG–AJ.</p>
